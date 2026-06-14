@@ -1,0 +1,9 @@
+# Core (required) -- the graded tabular path runs on just these
+numpy>=1.26
+matplotlib>=3.7
+gymnasium>=1.0
+
+# Optional (DRL "stretch" only -- src/dqn.py). The graded result does NOT
+# depend on these; a saved model artifact is included in results/.
+# torch>=2.2
+# stable-baselines3>=2.3

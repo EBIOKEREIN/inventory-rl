@@ -1,0 +1,48 @@
+{
+  "test": {
+    "policy": "DQN (SB3)",
+    "profit_mean": 1789.977,
+    "profit_std": 193.98377888627698,
+    "profit_p10": 1541.9,
+    "profit_min": 1250.0,
+    "fill_rate": 0.7877772072701021,
+    "stockout_rate": 0.3288111111111111,
+    "avg_on_hand": 10.831733333333334,
+    "avg_order_units": 6.2646444444444445,
+    "order_frequency": 0.21606666666666666,
+    "holding_cost_total": 974.856,
+    "lost_units_per_ep": 151.689,
+    "clip_rate": 0.007866666666666666
+  },
+  "surge_1.5x": {
+    "policy": "DQN (SB3)",
+    "profit_mean": 1891.8333333333333,
+    "profit_std": 198.9118704909846,
+    "profit_p10": 1625.9,
+    "profit_min": 1391.0,
+    "fill_rate": 0.611696941468716,
+    "stockout_rate": 0.5372222222222223,
+    "avg_on_hand": 7.032333333333334,
+    "avg_order_units": 7.219888888888889,
+    "order_frequency": 0.26685185185185184,
+    "holding_cost_total": 632.91,
+    "lost_units_per_ep": 416.8433333333333,
+    "clip_rate": 0.0028148148148148147
+  },
+  "delay_L4": {
+    "policy": "DQN (SB3)",
+    "profit_mean": 757.8833333333333,
+    "profit_std": 129.28566454002373,
+    "profit_p10": 587.8,
+    "profit_min": 404.0,
+    "fill_rate": 0.5869418211495862,
+    "stockout_rate": 0.4381111111111111,
+    "avg_on_hand": 6.868703703703703,
+    "avg_order_units": 4.714037037037037,
+    "order_frequency": 0.32825925925925925,
+    "holding_cost_total": 618.1833333333333,
+    "lost_units_per_ep": 295.23333333333335,
+    "clip_rate": 0.010962962962962963
+  },
+  "total_timesteps": 250000
+}
